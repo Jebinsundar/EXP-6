@@ -1,4 +1,4 @@
-<img width="1545" height="871" alt="Screenshot 2026-12-05 103755" src="https://github.com/user-attachments/assets/dff37645-b666-4eab-9fe7-04a522882831" /># EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
+EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
 | **Name:** | Jebin Sundar S | **Reg. No.:** | 26019457 |
 |---|---|---|---|
