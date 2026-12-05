@@ -2,7 +2,7 @@ EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
 | **Name:** | Jebin Sundar S | **Reg. No.:** | 26019457 |
 |---|---|---|---|
-| **Date:** | 28-11-2026 | **Batch / Section:** | 260DJ121 |
+| **Date:** | 28-11-2026 | **Batch / Section:** | 260DJ102 |
 
 ---
 
